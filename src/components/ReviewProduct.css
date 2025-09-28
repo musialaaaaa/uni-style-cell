@@ -1,0 +1,289 @@
+.product-reviews {
+  margin-top: 40px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #E6E6E6;  /* Thêm border cho toàn bộ component */
+}
+
+.product-reviews h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.rating-summary {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  border: 1px solid #E6E6E6;  /* Thêm border cho phần summary */
+}
+
+.rating-average {
+  text-align: center;
+}
+
+.average-score {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.total-reviews {
+  color: #666;
+  margin-top: 5px;
+}
+
+.rating-bars {
+  flex: 1;
+}
+
+.rating-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.rating-bar {
+  flex: 1;
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+}
+
+.rating-bar-fill {
+  height: 100%;
+  background: #ff6b00;
+  border-radius: 4px;
+}
+
+.review-btn {
+  background: #ff6b00 !important;
+  border: none !important;
+}
+
+.user-reviews {
+  margin-top: 30px;
+}
+
+.review-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #E6E6E6;  /* Điều chỉnh màu border cho review item */
+}
+
+.review-item:last-child {
+  border-bottom: none;  /* Bỏ border cho item cuối cùng */
+}
+
+.review-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  background: #ccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  color: #fff;
+}
+
+.review-info {
+  flex: 1;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.author-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.review-source {
+  color: #ff6b00;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.source-icon {
+  color: #ff6b00;
+  font-style: normal;
+}
+
+.review-content {
+  margin: 8px 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.review-footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.review-date {
+  color: #666;
+  font-size: 13px;
+}
+
+.review-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-link {
+  color: #666;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.action-link:hover {
+  color: #ff6b00;
+}
+
+.dot-separator {
+  color: #666;
+  font-size: 13px;
+}
+
+.review-pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.review-pagination span {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E6E6E6;  /* Điều chỉnh màu border cho pagination */
+  cursor: pointer;
+}
+
+.review-pagination span.active {
+  background: #ff6b00;
+  color: white;
+  border-color: #ff6b00;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .rating-summary {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rating-average {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .average-score {
+    margin-bottom: 0;
+  }
+
+  .review-btn {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .product-reviews {
+    padding: 15px;
+  }
+
+  .rating-summary {
+    padding: 15px;
+  }
+
+  .review-header {
+    gap: 8px;
+  }
+
+  .author-avatar {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .author-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .review-source {
+    font-size: 12px;
+  }
+
+  .review-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .review-date {
+    font-size: 12px;
+  }
+
+  .review-actions {
+    font-size: 12px;
+  }
+
+  .review-pagination {
+    gap: 5px;
+  }
+
+  .review-pagination span {
+    width: 25px;
+    height: 25px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .product-reviews h2 {
+    font-size: 18px;
+  }
+
+  .average-score {
+    font-size: 20px;
+  }
+
+  .total-reviews {
+    font-size: 12px;
+  }
+
+  .rating-bar-item {
+    font-size: 12px;
+  }
+
+  .author-name {
+    font-size: 14px;
+  }
+
+  .review-content {
+    font-size: 13px;
+  }
+}
